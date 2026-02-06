@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+  <body>
+    <script>
+      function oldFunction() {
+        function innerFunction() {
+          alert("This is an original function.");
+        }
+        return innerFunction;
+      }
+
+      let myFunction = oldFunction();
+      myFunction();
+    </script>
+  </body>
+</html>

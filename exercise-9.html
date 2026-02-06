@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Exercise 9</title>
+  </head>
+  <body>
+    <input type="number" id="num" placeholder="Enter a number" />
+    <button onclick="square()">Square</button>
+
+    <div id="output"></div>
+
+    <script>
+      function square() {
+        let n = document.getElementById("num").value;
+        document.getElementById("output").innerHTML = "Result: " + n * n;
+      }
+    </script>
+  </body>
+</html>
